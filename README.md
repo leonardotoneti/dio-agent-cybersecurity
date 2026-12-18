@@ -97,10 +97,8 @@ Usar somente código e sistemas próprios ou autorizados. Não incluir credencia
 - [NIST SP 800-82 Rev. 3](https://csrc.nist.gov/pubs/sp/800/82/r3/final)
 
 ## Entrega
-Publicar a especialização em repositório público próprio e enviar o **link do repositório**. Esta versão cobre os arquivos de configuração e a documentação, mas **não atende à parte de evidências de execução** solicitada pelo desafio.
 
-
-Nova Skill: Análise de Vulnerabilidades (Vulnerability Analysis)
+Análise de Vulnerabilidades (Vulnerability Analysis)
 A skill Vulnerability Analysis foi desenvolvida para especializar o DIO Agent na análise defensiva de vulnerabilidades de segurança da informação.
 Seu objetivo é orientar estudantes e profissionais na identificação, avaliação e mitigação de riscos, utilizando uma abordagem estruturada e educacional.
 Principais funcionalidades
