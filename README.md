@@ -98,3 +98,38 @@ Usar somente código e sistemas próprios ou autorizados. Não incluir credencia
 
 ## Entrega
 Publicar a especialização em repositório público próprio e enviar o **link do repositório**. Esta versão cobre os arquivos de configuração e a documentação, mas **não atende à parte de evidências de execução** solicitada pelo desafio.
+
+
+Nova Skill: Análise de Vulnerabilidades (Vulnerability Analysis)
+A skill Vulnerability Analysis foi desenvolvida para especializar o DIO Agent na análise defensiva de vulnerabilidades de segurança da informação.
+Seu objetivo é orientar estudantes e profissionais na identificação, avaliação e mitigação de riscos, utilizando uma abordagem estruturada e educacional.
+Principais funcionalidades
+
+- Análise de vulnerabilidades: identificação de possíveis falhas em códigos, configurações e infraestrutura.
+- Avaliação de riscos: classificação de impacto, probabilidade e severidade.
+- Segurança de aplicações (AppSec): identificação de vulnerabilidades como SQL Injection.
+- Referências técnicas: utilização de conceitos do OWASP, CWE e MITRE ATT&CK.
+- Mitigação: recomendações para correção de vulnerabilidades.
+- Validação: orientação para verificar a eficácia das correções.
+- Segurança industrial: consideração de riscos específicos de ambientes IT/OT.
+Metodologia
+A skill orienta o agente a seguir sete etapas:
+
+1. Compreender o contexto e confirmar a autorização.
+2. Identificar evidências e informações disponíveis.
+3. Reconhecer possíveis vulnerabilidades.
+4. Avaliar impacto, probabilidade e severidade.
+5. Recomendar medidas de mitigação.
+6. Propor procedimentos de validação.
+7. Consolidar os aprendizados.
+Arquivos relacionados
+
+- skills/vulnerability-analysis/SKILL.md
+- skills/vulnerability-analysis/README.md
+- agent/knowledge/security-basics.md
+- agent/persona.md
+- AGENTS.md
+Diferencial
+A especialização incorpora uma abordagem de Cybersegurança industrial, considerando disponibilidade, continuidade operacional e proteção de sistemas de automação.
+Status: implementação documental concluída. Testes funcionais com o agente ainda não executados
+
