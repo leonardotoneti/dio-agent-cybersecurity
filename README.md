@@ -96,7 +96,7 @@ Usar somente código e sistemas próprios ou autorizados. Não incluir credencia
 - [Python sqlite3](https://docs.python.org/3/library/sqlite3.html)
 - [NIST SP 800-82 Rev. 3](https://csrc.nist.gov/pubs/sp/800/82/r3/final)
 
-## Entrega
+## Diferencial
 
 Análise de Vulnerabilidades (Vulnerability Analysis)
 A skill Vulnerability Analysis foi desenvolvida para especializar o DIO Agent na análise defensiva de vulnerabilidades de segurança da informação.
